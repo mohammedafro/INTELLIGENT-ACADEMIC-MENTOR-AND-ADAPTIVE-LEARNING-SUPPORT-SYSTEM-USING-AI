@@ -1,0 +1,58 @@
+# ============================================================================
+# SkillFusion Backend - Production Dependencies
+# Generated: January 2026
+# Python Version: 3.8+
+# ============================================================================
+
+# ---- WEB FRAMEWORK ----
+Flask>=2.3.2
+flask-cors>=4.0.0
+flask-sqlalchemy>=3.0.5
+flask-caching>=2.0.2
+flask-sqlalchemy>=3.0.0
+flask-migrate>=4.0.0
+
+# ---- AUTHENTICATION & SECURITY ----
+flask-jwt-extended>=4.4.4
+PyJWT>=2.8.0
+Werkzeug>=2.3.6
+
+# ---- DATA PROCESSING & ML ----
+numpy<2.0.0
+pandas
+scikit-learn
+joblib
+scipy
+
+# ---- DATA VALIDATION ----
+pydantic>=2.0.2
+pydantic-settings>=2.0.2
+
+# ---- ENVIRONMENT & CONFIG ----
+python-dotenv==1.0.0
+google-generativeai
+
+# ---- DATABASE (Optional for production) ----
+# Uncomment one:
+# psycopg2-binary==2.9.6  # PostgreSQL adapter
+# pymongo==4.4.1          # MongoDB driver
+# SQLAlchemy==2.0.19
+
+# ---- LOGGING & MONITORING ----
+python-json-logger==2.0.7
+
+# ---- TESTING (Dev dependency - separate if possible) ----
+# pytest==7.4.0
+# pytest-cov==4.1.0
+
+# ---- NOTES ----
+# To create clean venv:
+#   python -m venv venv
+#   venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# To freeze current environment:
+#   pip freeze > requirements.txt
+#
+# For production with gunicorn:
+#   pip install gunicorn==21.2.0

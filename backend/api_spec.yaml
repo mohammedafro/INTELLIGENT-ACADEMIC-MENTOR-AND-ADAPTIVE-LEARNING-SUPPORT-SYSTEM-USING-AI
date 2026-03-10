@@ -1,0 +1,26 @@
+openapi: 3.0.0
+info:
+  title: Career Guidance API
+  version: 1.0.0
+paths:
+  /api/ping:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /api/predict:
+    post:
+      summary: Get recommendation probabilities
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                features:
+                  type: array
+      responses:
+        '200':
+          description: OK

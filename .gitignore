@@ -1,0 +1,107 @@
+# ============================================================================
+# Intelligent Academic Mentor — .gitignore
+# ============================================================================
+
+# ---- PYTHON VIRTUAL ENVIRONMENTS (LARGEST FILES ~500MB+) ----
+venv/
+env/
+ENV/
+.venv/
+backend/venv/
+**/venv/
+**/.venv/
+
+# ---- PYTHON CACHE ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ---- ML MODELS & BINARY DATA (large files) ----
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.model
+*.bin
+backend/model.pkl
+backend/label_encoder.joblib
+backend/vectorizer.joblib
+backend/models/*.pkl
+backend/models/*.joblib
+
+# ---- DATABASES ----
+*.db
+*.sqlite
+*.sqlite3
+backend/skillfusion.db
+backend/instance/
+instance/
+
+# ---- ENVIRONMENT VARIABLES (NEVER commit secrets) ----
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# ---- NODE & FRONTEND BUILD ----
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ---- LOGS ----
+logs/
+*.log
+backend_test.log
+migration_log.txt
+flake8.txt
+pylint_output.txt
+pyright_output.txt
+mypy.txt
+gemini_out.txt
+models.txt
+users.txt
+
+# ---- JUPYTER NOTEBOOKS ----
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ---- IDE & EDITOR ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ---- OS FILES ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- TESTING & COVERAGE ----
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ---- DEPLOYMENT & MISC ----
+.webassets-cache
+*.bak
+check_db.py
+verify_backend.py
+verify_fixes.py
+list_models.py
+test_gemini.py

@@ -1,0 +1,39 @@
+{
+  "software": [
+    {"title": "CS50 - Introduction to Computer Science", "url": "https://cs50.harvard.edu"},
+    {"title": "Full Stack Web Development (freeCodeCamp)", "url": "https://www.freecodecamp.org"},
+    {"title": "Coursera: Python for Everybody", "url": "https://www.coursera.org/specializations/python"}
+  ],
+  "data_science": [
+    {"title": "Coursera: Data Science Specialization (Johns Hopkins)", "url": "https://www.coursera.org/specializations/jhu-data-science"},
+    {"title": "Kaggle Learn", "url": "https://www.kaggle.com/learn"},
+    {"title": "Fast.ai Practical Deep Learning", "url": "https://www.fast.ai"}
+  ],
+  "finance": [
+    {"title": "Investopedia Tutorials", "url": "https://www.investopedia.com"},
+    {"title": "Coursera: Financial Markets", "url": "https://www.coursera.org/learn/financial-markets-global"}
+  ],
+  "teaching": [
+    {"title": "Google for Education", "url": "https://edu.google.com"},
+    {"title": "Coursera: Foundations of Teaching", "url": "https://www.coursera.org"}
+  ],
+  "design": [
+    {"title": "Interaction Design Foundation", "url": "https://www.interaction-design.org"},
+    {"title": "Coursera: UI / UX Design", "url": "https://www.coursera.org"}
+  ],
+  "management": [
+    {"title": "Coursera: Project Management Principles", "url": "https://www.coursera.org"}
+  ],
+  "engineering": [
+    {"title": "edX: Engineering Courses", "url": "https://www.edx.org"}
+  ],
+  "research": [
+    {"title": "ArXiv and Research Methodology Collections", "url": "https://arxiv.org"}
+  ],
+  "hr": [
+    {"title": "LinkedIn Learning: HR Courses", "url": "https://www.linkedin.com/learning"}
+  ],
+  "other": [
+    {"title": "Coursera: Career Success Specialization", "url": "https://www.coursera.org"}
+  ]
+}

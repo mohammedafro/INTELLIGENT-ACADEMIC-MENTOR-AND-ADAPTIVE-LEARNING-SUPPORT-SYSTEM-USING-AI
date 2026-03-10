@@ -1,0 +1,23 @@
+{
+  "venvPath": "backend",
+  "venv": "venv",
+  "pythonVersion": "3.11",
+  "include": [
+    "backend"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "venv"
+  ],
+  "reportMissingModuleSource": "none",
+  "reportMissingImports": "none",
+  "reportMissingTypeStubs": "none",
+  "reportGeneralTypeIssues": "none",
+  "reportArgumentType": "none",
+  "reportAttributeAccessIssue": "none",
+  "reportOperatorIssue": "none",
+  "reportCallIssue": "none",
+  "reportIndexIssue": "none",
+  "reportReturnType": "none",
+  "typeCheckingMode": "off"
+}

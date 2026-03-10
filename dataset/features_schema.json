@@ -1,0 +1,40 @@
+{
+  "fields": [
+    {
+      "name": "user_id",
+      "type": "string"
+    },
+    {
+      "name": "age",
+      "type": "integer"
+    },
+    {
+      "name": "education",
+      "type": "string"
+    },
+    {
+      "name": "interest_programming",
+      "type": "integer"
+    },
+    {
+      "name": "interest_data_science",
+      "type": "integer"
+    },
+    {
+      "name": "interest_design",
+      "type": "integer"
+    },
+    {
+      "name": "gpa",
+      "type": "float"
+    },
+    {
+      "name": "aptitude_score",
+      "type": "integer"
+    },
+    {
+      "name": "target",
+      "type": "string"
+    }
+  ]
+}

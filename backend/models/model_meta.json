@@ -1,0 +1,17 @@
+{
+  "model": "C:\\Users\\afroz\\Downloads\\career_guidance_project\\career-guidance-project\\backend\\model.pkl",
+  "vectorizer": "C:\\Users\\afroz\\Downloads\\career_guidance_project\\career-guidance-project\\backend\\vectorizer.joblib",
+  "label_encoder": "C:\\Users\\afroz\\Downloads\\career_guidance_project\\career-guidance-project\\backend\\label_encoder.joblib",
+  "classes": [
+    "data_science",
+    "design",
+    "engineering",
+    "finance",
+    "hr",
+    "management",
+    "other",
+    "research",
+    "software",
+    "teaching"
+  ]
+}
